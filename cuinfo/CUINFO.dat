@@ -1,0 +1,29 @@
+;bStatus
+;       achCurrency[4]
+;             ulValues
+;                      ulInitialTotalInCassette
+;                              ulCurrentTotalRemainingInCassette
+;                                      ulCurrentTotalDispensed
+;                                              ulCurrentTotalDispensedToCustomers
+;                                                      usNumber
+;                                                           bSoftwareDeconfigured
+;                                                                 usType
+;                                                                      bLowIndicator
+;                                                                           bAppLock
+;                                                                               bDevLock
+;                                                                                   usStatus
+;                                                                                      ulMinimum
+;                                                                                         ulMaximum
+;                                                                                                szUnitId
+;                                                                                                       ulRetractedCount
+;                                                                                                          ulCashInCount
+;                                                                                                             szPhysPositionName
+;                                                                                                                       szExtraPhys
+20,    ***   ,00000   ,00000  ,00000  ,00000  ,00000   ,6   ,0   ,2   ,0   ,0  ,0  ,0 ,0 ,00300 ,99999 ,1 ,0 ,REJECT1 ,
+20,    IQD   ,10000   ,01000  ,01000  ,00000  ,00000   ,1   ,0   ,3   ,0   ,0  ,0  ,0 ,0 ,07000 ,11101 ,1 ,0 ,CASHOUT1 ,
+20,    IQD   ,25000   ,01000  ,01000  ,00000  ,00000   ,2   ,0   ,3   ,0   ,0  ,0  ,0 ,0 ,07000 ,11102 ,1 ,0 ,CASHOUT2 ,
+20,    IQD   ,50000   ,01000  ,01000  ,00000  ,00000   ,3   ,0   ,3   ,0   ,0  ,0  ,0 ,0 ,07000 ,11103 ,1 ,0 ,CASHOUT3 ,
+20,    IQD   ,50000   ,01000  ,00986  ,00014  ,00014   ,4   ,0   ,3   ,0   ,0  ,0  ,0 ,0 ,07000 ,11104 ,1 ,0 ,CASHOUT4 ,
+20,    USS   ,00001   ,01000  ,01000  ,00000  ,00000   ,5   ,0   ,3   ,0   ,0  ,0  ,0 ,0 ,07000 ,11105 ,1 ,0 ,CASHOUT5 ,
+ExponentList=DEM,-2:EUR,-2:IQD,-3
+RetractAct=1
